@@ -33,5 +33,7 @@ No transaction ID, redacted payee names, £500 reporting threshold, same supplie
 names, small samples for some suppliers.
 
 ## How to run
+```
 pip install -r requirements.txt
-Open notebooks/benford.ipynb and run all cells.
+```
+Then open `notebooks/benford.ipynb` and run all cells.
